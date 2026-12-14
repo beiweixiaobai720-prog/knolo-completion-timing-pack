@@ -1,0 +1,122 @@
+[
+  {
+    "arm": "A",
+    "device": "synthetic-gpu",
+    "model_digest": "fixture-v1",
+    "suite": "completion-01",
+    "concurrency": 1,
+    "warm": true,
+    "passed": true,
+    "first_visible_ms": 380,
+    "eval_count": 64,
+    "eval_duration": 1950000000
+  },
+  {
+    "arm": "A",
+    "device": "synthetic-gpu",
+    "model_digest": "fixture-v1",
+    "suite": "completion-01",
+    "concurrency": 1,
+    "warm": true,
+    "passed": true,
+    "first_visible_ms": 400,
+    "eval_count": 64,
+    "eval_duration": 1975000000
+  },
+  {
+    "arm": "A",
+    "device": "synthetic-gpu",
+    "model_digest": "fixture-v1",
+    "suite": "completion-01",
+    "concurrency": 1,
+    "warm": true,
+    "passed": true,
+    "first_visible_ms": 420,
+    "eval_count": 64,
+    "eval_duration": 2000000000
+  },
+  {
+    "arm": "A",
+    "device": "synthetic-gpu",
+    "model_digest": "fixture-v1",
+    "suite": "completion-01",
+    "concurrency": 1,
+    "warm": true,
+    "passed": true,
+    "first_visible_ms": 410,
+    "eval_count": 64,
+    "eval_duration": 2025000000
+  },
+  {
+    "arm": "A",
+    "device": "synthetic-gpu",
+    "model_digest": "fixture-v1",
+    "suite": "completion-01",
+    "concurrency": 1,
+    "warm": true,
+    "passed": true,
+    "first_visible_ms": 390,
+    "eval_count": 64,
+    "eval_duration": 2050000000
+  },
+  {
+    "arm": "B",
+    "device": "synthetic-gpu",
+    "model_digest": "fixture-v1",
+    "suite": "completion-01",
+    "concurrency": 1,
+    "warm": true,
+    "passed": true,
+    "first_visible_ms": 490,
+    "eval_count": 64,
+    "eval_duration": 1550000000
+  },
+  {
+    "arm": "B",
+    "device": "synthetic-gpu",
+    "model_digest": "fixture-v1",
+    "suite": "completion-01",
+    "concurrency": 1,
+    "warm": true,
+    "passed": true,
+    "first_visible_ms": 500,
+    "eval_count": 64,
+    "eval_duration": 1575000000
+  },
+  {
+    "arm": "B",
+    "device": "synthetic-gpu",
+    "model_digest": "fixture-v1",
+    "suite": "completion-01",
+    "concurrency": 1,
+    "warm": true,
+    "passed": true,
+    "first_visible_ms": 530,
+    "eval_count": 64,
+    "eval_duration": 1600000000
+  },
+  {
+    "arm": "B",
+    "device": "synthetic-gpu",
+    "model_digest": "fixture-v1",
+    "suite": "completion-01",
+    "concurrency": 1,
+    "warm": true,
+    "passed": true,
+    "first_visible_ms": 510,
+    "eval_count": 64,
+    "eval_duration": 1625000000
+  },
+  {
+    "arm": "B",
+    "device": "synthetic-gpu",
+    "model_digest": "fixture-v1",
+    "suite": "completion-01",
+    "concurrency": 1,
+    "warm": true,
+    "passed": true,
+    "first_visible_ms": 470,
+    "eval_count": 64,
+    "eval_duration": 1650000000
+  }
+]
